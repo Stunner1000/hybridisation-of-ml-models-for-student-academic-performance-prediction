@@ -494,7 +494,7 @@ else:
 st.markdown("""
     <div class="footer">
         Hybridized Machine Learning Approach for Student Academic Performance Prediction System<br>
-        Amaraegbu Divine &nbsp;·&nbsp; Department of Computer Science &nbsp;·&nbsp; 2025<br><br>
+        Amaraegbu Divine Ezeudo &nbsp;·&nbsp; Department of Computer Science &nbsp;·&nbsp; 2026<br><br>
         Stacking Ensemble: Random Forest + Logistic Regression + Decision Tree + XGBoost Meta-Learner
     </div>
 """, unsafe_allow_html=True)
